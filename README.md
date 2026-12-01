@@ -25,8 +25,6 @@ Run locally
 bash
 What I learned
 
-Fill this in as you build. Ideas:
-
 Why the timer uses Date.now() instead of counting seconds with setInterval
 How stroke-dasharray and stroke-dashoffset make the ring animate
 How CSS variables and a data-mode attribute switch themes
